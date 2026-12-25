@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #fffaf3;
+  background: #101c29;
+  font: 15px/1.5 system-ui, sans-serif;
+}
+header, main {
+  max-width: 1470px;
+  margin: auto;
+  padding: 22px 3%;
+}
+h1 { margin: .2em 0; }
+b, a, summary { color: #ffd58a; }
+p { color: #c2ccd6; margin: .4em 0; }
+.filters {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #193340;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 3%;
+}
+button, select, input {
+  color: inherit;
+  font: inherit;
+  background: #243f4d;
+  padding: 6px 10px;
+  border: 1px solid #567382;
+  border-radius: 8px;
+  max-width: 100%;
+}
+select, button, summary, dialog { cursor: pointer; }
+input { width: 205px; }
+input::placeholder { color: #bccee1; }
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(198px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+article {
+  background: #1e3144;
+  border-radius: 12px;
+  overflow: hidden;
+  padding-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+.photo {
+  display: block;
+  padding: 0;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  aspect-ratio: 58 / 100;
+  background: #091523;
+}
+.photo:focus-visible { outline: 3px solid #ffd58a; outline-offset: -3px; }
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.full .photo { aspect-ratio: 1; }
+.full img { object-fit: contain; }
+h2, article p, details { margin: 8px 12px 0; font-size: 13px; }
+h2 { font-size: 17px; }
+dialog {
+  padding: 0;
+  border: 0;
+  background: #152137;
+  color: white;
+  max-width: 95vw;
+  border-radius: 12px;
+}
+dialog::backdrop { background: #000d; }
+dialog img { display: block; margin: auto; max-height: 76dvh; max-width: 94vw; }
+dialog button { width: 100%; padding: 12px; border: 0; }
+@media (max-width: 500px) {
+  main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  h2 { font-size: 15px; }
+  .filters { font-size: 13px; }
+  select { flex: 1; }
+  input { order: 1; flex: 1 1 55%; min-width: 0; }
+  .filters button { order: 2; }
+}

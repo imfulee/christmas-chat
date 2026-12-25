@@ -4,9 +4,9 @@
   "description": "",
   "scripts": {
     "test": "node --test",
-    "build": "vite build --base=./",
+    "build": "vite build",
     "dev": "vite",
-    "offline": "npm run build && node offline.mjs"
+    "offline": "npm run build -- --mode offline && node offline.mjs"
   },
   "repository": {
     "type": "git",
