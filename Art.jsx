@@ -1,5 +1,47 @@
 import React from "react";
 
+export function DifficultyIcon({ level }) {
+  return (
+    <svg viewBox="0 0 24 24" shapeRendering="crispEdges" aria-hidden="true">
+      {level === 0 && (
+        <>
+          <path fill="#22162a" d="M4 2h6v2h4V2h6v5h3v7h-2v9H3v-9H1V7h3z" />
+          <path fill="#43d48c" d="M5 3h4v2h2v3H7V7H5zm10 0h4v4h-2v1h-4V5h2z" />
+          <path fill="#10674d" d="M7 5h2v2H7zm8 0h2v2h-2z" />
+          <path fill="#c12846" d="M4 12h16v10H4z" />
+          <path fill="#ff5257" d="M2 8h20v4H2zm2 6h14v6H4z" />
+          <path fill="#ffaea0" d="M3 8h6v1H3zm2 6h2v4H5z" />
+          <path fill="#19ad77" d="M10 7h4v15h-4z" />
+          <path fill="#9bffbe" d="M10 8h2v4h-2zm0 6h2v6h-2z" />
+        </>
+      )}
+      {level === 1 && (
+        <>
+          <path fill="#372032" d="M8 1h8v2h2v6h5v5h-2v1h-4v2h2v2h1v4h-7v-3h-2v3H4v-4h1v-2h2v-2H3v-1H1V9h5V3h2z" />
+          <path fill="#bb6030" d="M9 2h6v1h2v5h-2v2h7v3h-2v1h-5v3h2v2h2v3h-5v-3h-4v3H5v-3h2v-2h2v-3H4v-1H2v-3h7V8H7V3h2z" />
+          <path fill="#f6ad59" d="M9 2h6v1h1v5h-2v2h7v2h-6v4h-1v1h2v2h1v2h-2v-3H9v3H6v-2h2v-2h1v-5H2v-2h7V8H7V4h2z" />
+          <path fill="#372032" d="M9 5h2v2H9zm4 0h2v2h-2z" />
+          <path fill="#fff8e7" d="M10 8h4v1h-4zm-6 2h2v4H4zm14 0h2v4h-2zM6 18h3v2H6zm9 0h3v2h-3z" />
+          <path fill="#cc2341" d="M9 10h2v1h2v-1h2v3h-2v-1h-2v1H9z" />
+          <path fill="#107353" d="M11 14h2v2h-2z" />
+        </>
+      )}
+      {level === 2 && (
+        <>
+          <path fill="currentColor" d="M8 1h2v2H9v2h1v2H8V6H7V3h1zm5 0h2v2h-1v2h1v2h-2V6h-1V3h1z" />
+          <path fill="#22162a" d="M2 7h18v2h3v7h-5v2h-2v2h-2v1h3v2H4v-2h3v-1H5v-2H3v-3H2zm17 5v2h2v-2z" fillRule="evenodd" />
+          <path fill="#d3f3ff" d="M3 8h15v7h-1v2h-2v1h-2v1h-1v2h4v1H5v-1h4v-2H8v-1H6v-1H4v-2H3zm15 2h4v5h-4v-1h3v-3h-3z" />
+          <path fill="#96133f" d="M4 10h13v5h-1v1h-2v1H7v-1H5v-2H4z" />
+          <path fill="#f33654" d="M4 10h13v2H4zm1 2h3v3H5z" />
+          <path fill="#fff8e7" d="M5 10h1v4H5z" />
+          <path fill="#ff8727" d="M16 4h5v1h1v5h-1v1h-5v-1h-1V5h1z" />
+          <path fill="#ffed9c" d="M18 5h1v5h-1zm-2 2h5v1h-5z" />
+        </>
+      )}
+    </svg>
+  );
+}
+
 const elf = [
   "..........kkk...",
   "........kkrrkwk.",

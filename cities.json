@@ -28,13 +28,13 @@
     "i": 2,
     "zh": "紐約",
     "en": "New York",
-    "author": "AskALotl",
-    "license": "CC0",
-    "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_%28cropped%29.jpg",
-    "landmark": "自由女神像",
-    "landmarkEn": "Statue of Liberty",
-    "difficulty": 1
+    "author": "Rob Young from United Kingdom",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_@_Rockefeller_Plaza_(11654317915).jpg",
+    "landmark": "洛克斐勒中心聖誕樹",
+    "landmarkEn": "Rockefeller Center Christmas Tree",
+    "difficulty": 2
   },
   {
     "i": 3,
@@ -430,18 +430,6 @@
     "difficulty": 2
   },
   {
-    "i": 116,
-    "zh": "西安",
-    "en": "Xi'an",
-    "author": "Alex Kwok",
-    "license": "CC BY-SA 3.0",
-    "link": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
-    "landmark": "大雁塔",
-    "landmarkEn": "Giant Wild Goose Pagoda",
-    "difficulty": 3
-  },
-  {
     "i": 117,
     "zh": "那霸|沖繩",
     "en": "Naha",
@@ -470,13 +458,14 @@
     "i": 121,
     "zh": "名古屋",
     "en": "Nagoya",
-    "author": "Fckmarcsaar",
+    "author": "Kyu3a",
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Burg_Nagoya_Mai_2026.jpg",
-    "landmark": "名古屋城",
-    "landmarkEn": "Nagoya Castle",
-    "difficulty": 3
+    "source": "https://commons.wikimedia.org/wiki/File:Illumination_of_SAKAE_Christmas_Memories_2026_-_1.jpg",
+    "landmark": "中部電力 MIRAI TOWER（名古屋電視塔）",
+    "landmarkEn": "Chubu Electric Power MIRAI TOWER",
+    "difficulty": 3,
+    "focus": 40
   },
   {
     "i": 142,
@@ -491,41 +480,17 @@
     "difficulty": 1
   },
   {
-    "i": 25,
-    "zh": "雅加達",
-    "en": "Jakarta",
-    "author": "Gunawan Kartapranata",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jakarta-Panorama.jpg",
-    "landmark": "印尼國家紀念塔",
-    "landmarkEn": "National Monument · Monas",
-    "difficulty": 4,
-    "focus": 76
-  },
-  {
-    "i": 26,
-    "zh": "畢爾包|畢爾巴鄂",
-    "en": "Bilbao",
-    "author": "Naotake Murayama",
-    "license": "CC BY 2.0",
-    "link": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
-    "landmark": "畢爾包古根漢美術館",
-    "landmarkEn": "Guggenheim Museum Bilbao",
-    "difficulty": 5
-  },
-  {
     "i": 27,
     "zh": "布魯塞爾",
     "en": "Brussels",
-    "author": "Trougnouf (Benoit Brummer)",
-    "license": "CC BY 4.0",
-    "link": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
-    "landmark": "原子球塔",
-    "landmarkEn": "Atomium",
-    "difficulty": 3
+    "author": "photophilde",
+    "license": "CC BY-SA 2.0",
+    "link": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Merry_Christmas_(4210119389).jpg",
+    "landmark": "布魯塞爾大廣場與市政廳",
+    "landmarkEn": "Grand-Place · Brussels Town Hall",
+    "difficulty": 3,
+    "focus": 61
   },
   {
     "i": 28,
@@ -537,18 +502,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:El_Obelisco_on_Christmas_night_(5462757279).jpg",
     "landmark": "布宜諾斯艾利斯方尖碑",
     "landmarkEn": "Obelisco de Buenos Aires",
-    "difficulty": 4
-  },
-  {
-    "i": 29,
-    "zh": "開普敦|開普頓",
-    "en": "Cape Town",
-    "author": "Danie van der Merwe from Cape Town, South Africa",
-    "license": "CC BY 2.0",
-    "link": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
-    "landmark": "桌山",
-    "landmarkEn": "Table Mountain",
     "difficulty": 4
   },
   {
@@ -565,18 +518,6 @@
     "focus": 30
   },
   {
-    "i": 31,
-    "zh": "巴庫",
-    "en": "Baku",
-    "author": "AlixSaz",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_night_Baku%2C_Azerbaijan_IMG_9682.jpg",
-    "landmark": "火焰塔",
-    "landmarkEn": "Flame Towers",
-    "difficulty": 5
-  },
-  {
     "i": 33,
     "zh": "阿格拉",
     "en": "Agra",
@@ -589,40 +530,16 @@
     "difficulty": 3
   },
   {
-    "i": 34,
-    "zh": "齋浦爾",
-    "en": "Jaipur",
-    "author": "Chainwit.",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
-    "landmark": "風之宮殿",
-    "landmarkEn": "Hawa Mahal",
-    "difficulty": 4
-  },
-  {
     "i": 36,
     "zh": "河內",
     "en": "Hanoi",
-    "author": "Clay Gilliland",
-    "license": "CC BY-SA 2.0",
-    "link": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hanoi%2C_Vietnam_%2812041825854%29.jpg",
-    "landmark": "一柱寺",
-    "landmarkEn": "One Pillar Pagoda",
+    "author": "Peter Addor",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xmas_Eve_in_front_of_the_St._Joseph_Cathedral_in_Hanoi_(39251039582).jpg",
+    "landmark": "河內聖若瑟主教座堂",
+    "landmarkEn": "St. Joseph’s Cathedral",
     "difficulty": 5
-  },
-  {
-    "i": 37,
-    "zh": "仰光",
-    "en": "Yangon",
-    "author": "Bjørn Christian Tørrissen",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_2017.jpg",
-    "landmark": "大金塔",
-    "landmarkEn": "Shwedagon Pagoda",
-    "difficulty": 4
   },
   {
     "i": 38,
@@ -662,64 +579,43 @@
     "difficulty": 3
   },
   {
-    "i": 42,
-    "zh": "瓦倫西亞|瓦倫西亞市|巴倫西亞",
-    "en": "Valencia",
-    "author": "Diliff",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hemispheric_Twilight_-_Valencia%2C_Spain_-_Jan_2007.jpg",
-    "landmark": "藝術科學城半球體劇院",
-    "landmarkEn": "L’Hemisfèric",
-    "difficulty": 5
-  },
-  {
     "i": 43,
     "zh": "塞維亞|塞維利亞",
     "en": "Seville",
-    "author": "Carlos Delgado",
+    "author": "CarlosVdeHabsburgo",
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
-    "landmark": "西班牙廣場",
-    "landmarkEn": "Plaza de España",
-    "difficulty": 4
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%81ngeles_(Plaza_de_San_Francisco)_01.jpg",
+    "landmark": "聖方濟各廣場與市政廳",
+    "landmarkEn": "Plaza de San Francisco · Seville City Hall",
+    "difficulty": 5,
+    "focus": 61
   },
   {
     "i": 44,
     "zh": "里斯本",
     "en": "Lisbon",
-    "author": "Alvesgaspar",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
-    "landmark": "貝倫塔",
-    "landmarkEn": "Belém Tower",
-    "difficulty": 3
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_do_Com%C3%A9rcio_Lisbon_12_2016_9596.jpg",
+    "landmark": "商業廣場與奧古斯塔街凱旋門",
+    "landmarkEn": "Praça do Comércio · Rua Augusta Arch",
+    "difficulty": 3,
+    "focus": 24
   },
   {
     "i": 45,
     "zh": "波多|波爾圖",
     "en": "Porto",
-    "author": "Diego Delso (1974–) ",
+    "author": "Paula Santos",
     "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_02.JPG",
-    "landmark": "路易一世大橋",
-    "landmarkEn": "Dom Luís I Bridge",
-    "difficulty": 4
-  },
-  {
-    "i": 46,
-    "zh": "馬拉喀什|馬拉克什",
-    "en": "Marrakesh",
-    "author": "Rol1000",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Marokko0112_%28retouched%29.jpg",
-    "landmark": "庫圖比亞清真寺宣禮塔",
-    "landmarkEn": "Koutoubia Mosque Minaret",
-    "difficulty": 5
+    "link": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Porto_Ribeira.jpg",
+    "landmark": "里貝拉歷史街區與杜羅河",
+    "landmarkEn": "Ribeira Historic District · Douro River",
+    "difficulty": 4,
+    "focus": 48
   },
   {
     "i": 47,
@@ -737,13 +633,14 @@
     "i": 113,
     "zh": "阿姆斯特丹",
     "en": "Amsterdam",
-    "author": "Syd Storm",
-    "license": "CC0",
-    "link": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:ICE_Amsterdam_-_I_amsterdam_-_Rijksmuseum_2016.jpg",
-    "landmark": "荷蘭國家博物館",
-    "landmarkEn": "Rijksmuseum",
-    "difficulty": 3
+    "author": "Nan Palmero from San Antonio, TX, USA",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_Houses_at_Night_(52555856777).jpg",
+    "landmark": "阿姆斯特丹運河屋",
+    "landmarkEn": "Amsterdam Canal Houses",
+    "difficulty": 3,
+    "focus": 40
   },
   {
     "i": 123,
@@ -759,42 +656,6 @@
     "focus": 82
   },
   {
-    "i": 125,
-    "zh": "底特律",
-    "en": "Detroit",
-    "author": "Crisco 1492",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Renaissance_Center%2C_Detroit%2C_Michigan_from_S_2014-12-07.jpg",
-    "landmark": "文藝復興中心",
-    "landmarkEn": "Renaissance Center",
-    "difficulty": 5
-  },
-  {
-    "i": 126,
-    "zh": "聖路易|聖路易斯",
-    "en": "St. Louis",
-    "author": "St_Louis_night_expblend.jpg: Daniel Schwen · derivative work: ←fetchcomms",
-    "license": "CC BY-SA 2.5",
-    "link": "https://creativecommons.org/licenses/by-sa/2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg",
-    "landmark": "聖路易拱門",
-    "landmarkEn": "Gateway Arch",
-    "difficulty": 4
-  },
-  {
-    "i": 127,
-    "zh": "德里|新德里",
-    "en": "Delhi",
-    "author": "Deepak Venugopal",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Qutab_Minar_with_Lighting.jpg",
-    "landmark": "古德卜塔",
-    "landmarkEn": "Qutb Minar",
-    "difficulty": 5
-  },
-  {
     "i": 128,
     "zh": "清萊",
     "en": "Chiang Rai",
@@ -807,28 +668,17 @@
     "difficulty": 3
   },
   {
-    "i": 129,
-    "zh": "巴拿馬城",
-    "en": "Panama City",
-    "author": "Mariordo (Mario Roberto Durán Ortiz)",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Panama_08_2013_F%26F_Tower_7103.JPG",
-    "landmark": "螺旋塔",
-    "landmarkEn": "F&F Tower",
-    "difficulty": 5
-  },
-  {
     "i": 131,
     "zh": "斯德哥爾摩",
     "en": "Stockholm",
-    "author": "Koyos",
-    "license": "Public domain",
-    "link": "",
-    "source": "https://commons.wikimedia.org/wiki/File:Stockholm-City-Hall-2-Winter-2010.jpg",
-    "landmark": "斯德哥爾摩市政廳",
-    "landmarkEn": "Stockholm City Hall",
-    "difficulty": 4
+    "author": "Tunegravity",
+    "license": "CC0",
+    "link": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Stockholm_Gamla_Stan_Stortorget_during_Christmas.jpg",
+    "landmark": "斯德哥爾摩老城大廣場",
+    "landmarkEn": "Stortorget · Gamla Stan",
+    "difficulty": 4,
+    "focus": 53
   },
   {
     "i": 132,
@@ -844,90 +694,43 @@
     "focus": 100
   },
   {
-    "i": 133,
-    "zh": "奧斯陸",
-    "en": "Oslo",
-    "author": "YougoPL",
-    "license": "CC BY 2.0",
-    "link": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Oslo_in_the_winter_-_Opera_(night).jpg",
-    "landmark": "奧斯陸歌劇院",
-    "landmarkEn": "Oslo Opera House",
-    "difficulty": 4,
-    "focus": 26
-  },
-  {
-    "i": 135,
-    "zh": "索菲亞|蘇菲亞",
-    "en": "Sofia",
-    "author": "Jose Ligero Loarte",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Alejandro_Nevski_--_2019_--_Sof%C3%ADa%2C_Bulgaria.jpg",
-    "landmark": "亞歷山大涅夫斯基主教座堂",
-    "landmarkEn": "Alexander Nevsky Cathedral",
-    "difficulty": 5
-  },
-  {
-    "i": 136,
-    "zh": "貝爾格勒",
-    "en": "Belgrade",
-    "author": "Npps90",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hram_svetog_save_beograd_0005_%28edited%29.jpg",
-    "landmark": "聖薩瓦教堂",
-    "landmarkEn": "Church of Saint Sava",
-    "difficulty": 5
-  },
-  {
     "i": 138,
     "zh": "杜布羅夫尼克|杜布羅夫尼克市",
     "en": "Dubrovnik",
-    "author": "Miroslav.vajdic",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Dubrovnik_s_24.jpg",
-    "landmark": "杜布羅夫尼克古城牆",
-    "landmarkEn": "Walls of Dubrovnik",
-    "difficulty": 4
+    "author": "donald judge",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:28.12.16_Stradun_Dubrovnik_06_(31801256922).jpg",
+    "landmark": "杜布羅夫尼克古城史特拉敦大道",
+    "landmarkEn": "Stradun · Old Town",
+    "difficulty": 5,
+    "focus": 52
   },
   {
     "i": 140,
     "zh": "墨西哥城",
     "en": "Mexico City",
-    "author": "Xavier Quetzalcoatl Contreras Castillo",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bellas_Artes_01.jpg",
-    "landmark": "藝術宮",
-    "landmarkEn": "Palacio de Bellas Artes",
-    "difficulty": 4
+    "author": "Abraham P V",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_and_Metropolitan_Cathedral_at_Mexico%27s_City_downtown.jpg",
+    "landmark": "憲法廣場與墨西哥城主教座堂",
+    "landmarkEn": "Zócalo · Metropolitan Cathedral",
+    "difficulty": 4,
+    "focus": 17
   },
   {
     "i": 141,
     "zh": "布拉提斯拉瓦|布拉迪斯拉發",
     "en": "Bratislava",
-    "author": "Christian David",
+    "author": "Punteador",
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Old_Town_and_castle_from_Michael%27s_Gate,_Bratislava_Region.jpg",
-    "landmark": "布拉提斯拉瓦城堡",
-    "landmarkEn": "Bratislava Castle",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_Square_(Bratislava)_%E2%80%93_Christmas_market_2026_%E2%80%93_03.jpg",
+    "landmark": "主廣場與舊市政廳",
+    "landmarkEn": "Hlavné námestie · Old Town Hall",
     "difficulty": 5,
     "focus": 22
-  },
-  {
-    "i": 143,
-    "zh": "卡薩布蘭卡|卡薩布蘭加",
-    "en": "Casablanca",
-    "author": "Sgroey",
-    "license": "CC BY 4.0",
-    "link": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Casablanca_panorama.jpg",
-    "landmark": "哈桑二世清真寺",
-    "landmarkEn": "Hassan II Mosque",
-    "difficulty": 5
   },
   {
     "i": 144,
@@ -967,18 +770,6 @@
     "landmarkEn": "Mole Antonelliana",
     "difficulty": 5,
     "focus": 24
-  },
-  {
-    "i": 150,
-    "zh": "第比利斯|提比里斯",
-    "en": "Tbilisi",
-    "author": "ako-aleko",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mtkvari_-_panoramio.jpg",
-    "landmark": "和平橋",
-    "landmarkEn": "Bridge of Peace",
-    "difficulty": 5
   },
   {
     "i": 48,

@@ -15,7 +15,7 @@ import {
   Play,
   LockKeyhole,
 } from "lucide-react";
-import { Night, Face, Avatar, ChristmasSky } from "./Art";
+import { Night, Face, Avatar, ChristmasSky, DifficultyIcon } from "./Art";
 import Finale from "./Finale";
 import cities from "./cities.json";
 import { drawRounds, levels, themes } from "./rounds.mjs";
@@ -54,12 +54,8 @@ const aliases = {
   24: ["rio"],
   100: ["la"],
   108: ["macao"],
-  116: ["xian", "xi’an"],
   117: ["okinawa"],
-  126: ["saint louis"],
-  127: ["new delhi"],
   45: ["oporto"],
-  46: ["marrakech"],
   49: ["nürnberg"],
   53: ["münchen"],
   51: ["wien"],
@@ -356,7 +352,7 @@ function App() {
               aria-pressed={l === i}
               onClick={() => level(i)}
             >
-              <span aria-hidden="true">{"★".repeat(i + 1)}</span>
+              <DifficultyIcon level={i} />
               {v}
             </button>
           ))}

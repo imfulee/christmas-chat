@@ -128,17 +128,14 @@ nav button {
   color: #ccd4e9;
   height: 36px;
 }
-nav span {
-  font-size: 13px;
-  letter-spacing: -1px;
-  color: var(--gold);
+nav svg {
+  width: 24px;
+  height: 24px;
+  flex: none;
 }
 nav button[aria-pressed="true"] {
   background: var(--gold);
   color: #251d1b;
-}
-nav button[aria-pressed="true"] span {
-  color: #382821;
 }
 .tools {
   justify-content: end;
