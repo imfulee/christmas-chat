@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
+    "test": "node --test",
     "build": "vite build --base=./",
     "dev": "vite",
     "offline": "npm run build && node offline.mjs"

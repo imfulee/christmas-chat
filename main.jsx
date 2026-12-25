@@ -18,6 +18,7 @@ import {
 import { Night, Face, Avatar, ChristmasSky } from "./Art";
 import Finale from "./Finale";
 import cities from "./cities.json";
+import { drawRounds, levels, themes } from "./rounds.mjs";
 import "./style.css";
 
 const names = [
@@ -45,8 +46,6 @@ const posts = [
   "放風一下就回去 🍪",
   "有人要一起翹班嗎？👀",
 ];
-const levels = ["簡單", "困難", "聖誕"];
-const themes = ["世界大城市", "世界城市挑戰", "聖誕市集名城"];
 const aliases = {
   2: ["nyc", "newyorkcity"],
   11: ["hk"],
@@ -63,9 +62,9 @@ const aliases = {
   46: ["marrakech"],
   49: ["nürnberg"],
   53: ["münchen"],
-  52: ["köln"],
   51: ["wien"],
-  66: ["quebec"],
+  72: ["praha"],
+  152: ["wroclaw", "breslau"],
   63: ["frankfurt am main"],
 };
 const normalize = (s) =>
@@ -80,23 +79,7 @@ const matches = (q, s) =>
     (a) => normalize(a) === normalize(s),
   );
 const photo = (q) => window.offlinePhotos?.[q.i] ?? "./photos/" + q.i + ".webp";
-function draw(l, old = []) {
-  const pool = cities.filter((q) => q.level === l && !old.includes(q));
-  const list =
-    !old.length && !l
-      ? [0, 1, 3].map(
-          (id) =>
-            pool.splice(
-              pool.findIndex((q) => q.i === id),
-              1,
-            )[0],
-        )
-      : [];
-  while (list.length < 10)
-    list.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
-  if (!old.length && !l) list.push(...list.splice(2, 1));
-  return { list, caught: [], pos: 0, end: 0, expired: false };
-}
+const framing = (q) => ({ objectPosition: `${q.focus ?? 50}% center` });
 function Setup({ settings, save, started }) {
   return (
     <>
@@ -160,6 +143,7 @@ function Story({ q, i, done, catchElf, open, next, controls }) {
       <img
         className="cover"
         data-city={q.i}
+        style={framing(q)}
         src={photo(q)}
         alt="精靈拍攝的城市地標"
       />
@@ -259,7 +243,7 @@ function Landmark({ city, dismiss }) {
 }
 function App() {
   const [detail, showDetail] = useState(null);
-  const [rounds, update] = useState(() => levels.map((_, i) => draw(i)));
+  const [rounds, update] = useState(() => drawRounds(cities));
   const [l, level] = useState(0),
     [modal, open] = useState(""),
     [version, bump] = useState(0);
@@ -318,7 +302,7 @@ function App() {
     if (caught.length === 9) open("win");
   }
   function redraw() {
-    update(rounds.map((r, i) => draw(i, r.list)));
+    update(drawRounds(cities, rounds));
     bump(version + 1);
     open("");
   }
@@ -342,6 +326,7 @@ function App() {
         <img
           className="cover"
           data-city={list[i].i}
+          style={framing(list[i])}
           src={photo(list[i])}
           alt=""
         />
@@ -371,7 +356,7 @@ function App() {
               aria-pressed={l === i}
               onClick={() => level(i)}
             >
-              <span>{i === 2 ? "❄" : "★".repeat(i + 1)}</span>
+              <span aria-hidden="true">{"★".repeat(i + 1)}</span>
               {v}
             </button>
           ))}
@@ -579,7 +564,7 @@ function App() {
                 onClick={() => showDetail(city)}
                 aria-haspopup="dialog"
               >
-                <img src={photo(city)} alt="" />
+                <img src={photo(city)} style={framing(city)} alt="" />
                 {names[i]}
                 {caught.includes(i) && <Check size={16} />}
                 <b>

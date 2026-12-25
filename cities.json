@@ -7,9 +7,10 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Le_march%C3%A9_de_No%C3%ABl_europ%C3%A9en_au_Trocad%C3%A9ro_(Paris)_(4175210166).jpg",
-    "level": 0,
     "landmark": "艾菲爾鐵塔",
-    "landmarkEn": "Eiffel Tower"
+    "landmarkEn": "Eiffel Tower",
+    "difficulty": 1,
+    "focus": 68
   },
   {
     "i": 1,
@@ -19,9 +20,9 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Keyakizaka_Illuminaton_2022.jpg",
-    "level": 0,
     "landmark": "東京鐵塔",
-    "landmarkEn": "Tokyo Tower"
+    "landmarkEn": "Tokyo Tower",
+    "difficulty": 1
   },
   {
     "i": 2,
@@ -31,21 +32,21 @@
     "license": "CC0",
     "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_%28cropped%29.jpg",
-    "level": 0,
     "landmark": "自由女神像",
-    "landmarkEn": "Statue of Liberty"
+    "landmarkEn": "Statue of Liberty",
+    "difficulty": 1
   },
   {
     "i": 3,
     "zh": "倫敦",
     "en": "London",
-    "author": "Loco Steve from Bromley , UK",
-    "license": "CC BY-SA 2.0",
-    "link": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:%22St_Stephen%27s_tower%22_London_%22Christmas_Tree%22_(23481557619).jpg",
-    "level": 0,
+    "author": "Ciara Ní Riain",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Big_Ben_Elizabeth_Tower_at_night_Christmas_2025_Intentional_photo.jpg",
     "landmark": "伊莉莎白塔（大笨鐘）",
-    "landmarkEn": "Elizabeth Tower · Big Ben"
+    "landmarkEn": "Elizabeth Tower · Big Ben",
+    "difficulty": 1
   },
   {
     "i": 4,
@@ -55,9 +56,10 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Celio_-_albero_di_Natale_al_Colosseo_1000332s.jpg",
-    "level": 0,
     "landmark": "羅馬競技場",
-    "landmarkEn": "Colosseum"
+    "landmarkEn": "Colosseum",
+    "difficulty": 1,
+    "focus": 60
   },
   {
     "i": 5,
@@ -67,9 +69,9 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
-    "level": 0,
     "landmark": "雪梨歌劇院",
-    "landmarkEn": "Sydney Opera House"
+    "landmarkEn": "Sydney Opera House",
+    "difficulty": 1
   },
   {
     "i": 6,
@@ -79,21 +81,23 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Xmas_comes_early_to_Marina_Bay_Sands_(8182538298).jpg",
-    "level": 0,
     "landmark": "濱海灣金沙",
-    "landmarkEn": "Marina Bay Sands"
+    "landmarkEn": "Marina Bay Sands",
+    "difficulty": 2,
+    "focus": 60
   },
   {
     "i": 7,
     "zh": "台北",
     "en": "Taipei",
-    "author": "Matt @ PEK from Taipei, Taiwan",
-    "license": "CC BY-SA 2.0",
-    "link": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_-_Christmas_tree_-_(4198249208).jpg",
-    "level": 0,
+    "author": "阿道",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SKM_Christmas_tree_at_SKM_Taipei_Xinyi_Place_A11_03_20251215.jpg",
     "landmark": "台北101",
-    "landmarkEn": "Taipei 101"
+    "landmarkEn": "Taipei 101",
+    "difficulty": 1,
+    "focus": 18
   },
   {
     "i": 8,
@@ -103,45 +107,47 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
-    "level": 0,
     "landmark": "哈里發塔",
-    "landmarkEn": "Burj Khalifa"
+    "landmarkEn": "Burj Khalifa",
+    "difficulty": 2
   },
   {
     "i": 9,
     "zh": "北京",
     "en": "Beijing",
-    "author": "Shujianyang",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
-    "level": 0,
+    "author": "·˙·ChinaUli2010·.·",
+    "license": "CC BY 3.0",
+    "link": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C2%B7%CB%99%C2%B7ChinaUli2010%C2%B7.%C2%B7_Beijing_-_Snow_in_the_Temple_of_Heaven_Park_-_panoramio_(1).jpg",
     "landmark": "天壇祈年殿",
-    "landmarkEn": "Hall of Prayer for Good Harvests"
+    "landmarkEn": "Hall of Prayer for Good Harvests",
+    "difficulty": 2
   },
   {
     "i": 10,
     "zh": "大阪",
     "en": "Osaka",
-    "author": "663highland",
-    "license": "CC BY-SA 3.0",
-    "link": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
-    "level": 0,
+    "author": "Hironoyama",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%9C%E3%81%AE%E5%A4%A7%E9%98%AA%E5%9F%8E.jpg",
     "landmark": "大阪城天守閣",
-    "landmarkEn": "Osaka Castle"
+    "landmarkEn": "Osaka Castle",
+    "difficulty": 2,
+    "focus": 59
   },
   {
     "i": 11,
     "zh": "香港",
     "en": "Hong Kong",
-    "author": "WiNG",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Victoria_Harbour_Pano_View_from_ICC_201105.jpg",
-    "level": 0,
+    "author": "PrzemekJaczewski",
+    "license": "CC BY 3.0",
+    "link": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Night_view_of_Hong_Kong_from_Tsim_Sha_Tsui.jpg",
     "landmark": "維多利亞港",
-    "landmarkEn": "Victoria Harbour"
+    "landmarkEn": "Victoria Harbour",
+    "difficulty": 2,
+    "focus": 56
   },
   {
     "i": 12,
@@ -151,9 +157,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers._View_from_KLCC._Christmas_Tree._2019-12-09_22-24-51.jpg",
-    "level": 0,
     "landmark": "雙子星塔",
-    "landmarkEn": "Petronas Twin Towers"
+    "landmarkEn": "Petronas Twin Towers",
+    "difficulty": 1
   },
   {
     "i": 13,
@@ -163,9 +169,9 @@
     "license": "CC BY 4.0",
     "link": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_20251126.jpg",
-    "level": 0,
     "landmark": "東方明珠塔",
-    "landmarkEn": "Oriental Pearl Tower"
+    "landmarkEn": "Oriental Pearl Tower",
+    "difficulty": 1
   },
   {
     "i": 15,
@@ -175,9 +181,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
-    "level": 0,
     "landmark": "金門大橋",
-    "landmarkEn": "Golden Gate Bridge"
+    "landmarkEn": "Golden Gate Bridge",
+    "difficulty": 1
   },
   {
     "i": 16,
@@ -187,21 +193,22 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
-    "level": 0,
     "landmark": "鄭王廟",
-    "landmarkEn": "Wat Arun"
+    "landmarkEn": "Wat Arun",
+    "difficulty": 2
   },
   {
     "i": 17,
     "zh": "京都",
     "en": "Kyoto",
-    "author": "Nacaru",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
-    "level": 0,
+    "author": "Takeshi Kuboki from Amagasaki, Japan",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E3%81%AE%E9%87%91%E9%96%A3%E5%AF%BA_Kinkakuji_in_snow_(5314109935).jpg",
     "landmark": "金閣寺",
-    "landmarkEn": "Kinkaku-ji"
+    "landmarkEn": "Kinkaku-ji",
+    "difficulty": 1,
+    "focus": 39
   },
   {
     "i": 18,
@@ -211,9 +218,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:220_La_Sagrada_Fam%C3%ADlia_(Barcelona),_des_de_l%27avinguda_de_Gaud%C3%AD,_Nadal_2024.jpg",
-    "level": 0,
     "landmark": "聖家堂",
-    "landmarkEn": "Sagrada Família"
+    "landmarkEn": "Sagrada Família",
+    "difficulty": 2
   },
   {
     "i": 19,
@@ -223,9 +230,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg",
-    "level": 0,
     "landmark": "里亞德橋",
-    "landmarkEn": "Rialto Bridge"
+    "landmarkEn": "Rialto Bridge",
+    "difficulty": 2
   },
   {
     "i": 20,
@@ -235,9 +242,9 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Space-Needle-Christmas.jpg",
-    "level": 0,
     "landmark": "太空針塔",
-    "landmarkEn": "Space Needle"
+    "landmarkEn": "Space Needle",
+    "difficulty": 2
   },
   {
     "i": 21,
@@ -247,21 +254,21 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:CN_Tower_from_Puente_de_Luz%2C_Toronto%2C_Ontario%2C_2025-08-25_01.jpg",
-    "level": 0,
     "landmark": "加拿大國家電視塔",
-    "landmarkEn": "CN Tower"
+    "landmarkEn": "CN Tower",
+    "difficulty": 3
   },
   {
     "i": 22,
     "zh": "莫斯科",
     "en": "Moscow",
-    "author": "Tsy1980",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg",
-    "level": 0,
+    "author": "Юрий Д.К.",
+    "license": "CC BY 4.0",
+    "link": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_2024_-_St._Basil%27s_Cathedral_at_night1.jpg",
     "landmark": "聖瓦西里主教座堂",
-    "landmarkEn": "Saint Basil’s Cathedral"
+    "landmarkEn": "Saint Basil’s Cathedral",
+    "difficulty": 2
   },
   {
     "i": 24,
@@ -271,9 +278,9 @@
     "license": "CC BY-SA 3.0 de",
     "link": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg",
-    "level": 0,
     "landmark": "里約基督像",
-    "landmarkEn": "Christ the Redeemer"
+    "landmarkEn": "Christ the Redeemer",
+    "difficulty": 2
   },
   {
     "i": 100,
@@ -283,9 +290,9 @@
     "license": "CC BY-SA 2.0",
     "link": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_%288485145044%29.jpg",
-    "level": 0,
     "landmark": "好萊塢標誌",
-    "landmarkEn": "Hollywood Sign"
+    "landmarkEn": "Hollywood Sign",
+    "difficulty": 1
   },
   {
     "i": 101,
@@ -295,9 +302,9 @@
     "license": "CC0",
     "link": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Brandenburg_gate_Berlin_with_Christmas_tree_at_night_2022-12-09_02.jpg",
-    "level": 0,
     "landmark": "布蘭登堡門",
-    "landmarkEn": "Brandenburg Gate"
+    "landmarkEn": "Brandenburg Gate",
+    "difficulty": 2
   },
   {
     "i": 102,
@@ -307,9 +314,9 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
-    "level": 0,
     "landmark": "帕德嫩神殿",
-    "landmarkEn": "Parthenon"
+    "landmarkEn": "Parthenon",
+    "difficulty": 2
   },
   {
     "i": 103,
@@ -319,9 +326,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:DUOMO_NATALE_VIA_MERCANTI.jpg",
-    "level": 0,
     "landmark": "米蘭大教堂",
-    "landmarkEn": "Milan Cathedral"
+    "landmarkEn": "Milan Cathedral",
+    "difficulty": 3
   },
   {
     "i": 105,
@@ -331,9 +338,10 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dragon_and_Tiger_Pagodas_02.jpg",
-    "level": 0,
     "landmark": "蓮池潭龍虎塔",
-    "landmarkEn": "Dragon and Tiger Pagodas"
+    "landmarkEn": "Dragon and Tiger Pagodas",
+    "difficulty": 1,
+    "focus": 39
   },
   {
     "i": 106,
@@ -343,9 +351,9 @@
     "license": "CC BY 4.0",
     "link": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:National_Taichung_Theater_aerial_view_2019.jpg",
-    "level": 0,
     "landmark": "臺中國家歌劇院",
-    "landmarkEn": "National Taichung Theater"
+    "landmarkEn": "National Taichung Theater",
+    "difficulty": 2
   },
   {
     "i": 107,
@@ -355,21 +363,22 @@
     "license": "CC BY 4.0",
     "link": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:%28TWN-Tainan_City%29_Chihkan_Tower_2026-12-05_-_1.jpg",
-    "level": 0,
     "landmark": "赤崁樓",
-    "landmarkEn": "Chihkan Tower"
+    "landmarkEn": "Chihkan Tower",
+    "difficulty": 2
   },
   {
     "i": 108,
     "zh": "澳門",
     "en": "Macau",
-    "author": "GG001213",
-    "license": "CC0",
-    "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%89%E5%B7%B4%E7%89%8C%E5%9D%8A.jpg",
-    "level": 0,
+    "author": "kewl.lu",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Macau_-_Ruins_of_Saint_Paul.jpg",
     "landmark": "大三巴牌坊",
-    "landmarkEn": "Ruins of St. Paul’s"
+    "landmarkEn": "Ruins of St. Paul’s",
+    "difficulty": 1,
+    "focus": 39
   },
   {
     "i": 109,
@@ -379,9 +388,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sapporo_television_tower_at_night_IMG_2982.jpg",
-    "level": 0,
     "landmark": "札幌電視塔",
-    "landmarkEn": "Sapporo TV Tower"
+    "landmarkEn": "Sapporo TV Tower",
+    "difficulty": 2
   },
   {
     "i": 110,
@@ -391,33 +400,34 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
-    "level": 0,
     "landmark": "東大寺大佛殿",
-    "landmarkEn": "Tōdai-ji Great Buddha Hall"
+    "landmarkEn": "Tōdai-ji Great Buddha Hall",
+    "difficulty": 3
   },
   {
     "i": 111,
     "zh": "伊斯坦堡|伊斯坦布爾",
     "en": "Istanbul",
-    "author": "Adli Wahid",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
-    "level": 0,
+    "author": "Pedro J Pacheco",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Snow_Night.jpg",
     "landmark": "聖索菲亞大清真寺",
-    "landmarkEn": "Hagia Sophia"
+    "landmarkEn": "Hagia Sophia",
+    "difficulty": 3,
+    "focus": 59
   },
   {
     "i": 115,
     "zh": "廣州",
     "en": "Guangzhou",
-    "author": "Tim Wu",
+    "author": "Gong Ting-Lai",
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Canton_Tower_20241027_%28cropped%29.jpg",
-    "level": 0,
+    "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_tower_nocturnal_lighting_02.jpg",
     "landmark": "廣州塔",
-    "landmarkEn": "Canton Tower"
+    "landmarkEn": "Canton Tower",
+    "difficulty": 2
   },
   {
     "i": 116,
@@ -427,21 +437,21 @@
     "license": "CC BY-SA 3.0",
     "link": "http://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
-    "level": 0,
     "landmark": "大雁塔",
-    "landmarkEn": "Giant Wild Goose Pagoda"
+    "landmarkEn": "Giant Wild Goose Pagoda",
+    "difficulty": 3
   },
   {
     "i": 117,
     "zh": "那霸|沖繩",
     "en": "Naha",
-    "author": "CEphoto, Uwe Aranas",
+    "author": "Qiuqizhenghong",
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
-    "level": 0,
+    "source": "https://commons.wikimedia.org/wiki/File:Shuri_Castle_-_Light_up.JPG",
     "landmark": "首里城正殿",
-    "landmarkEn": "Shuri Castle · Seiden"
+    "landmarkEn": "Shuri Castle · Seiden",
+    "difficulty": 3
   },
   {
     "i": 118,
@@ -451,9 +461,10 @@
     "license": "CC BY-SA 2.0",
     "link": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_and_Flinders_Street_Station_at_Federation_Square,_Melbourne.jpg",
-    "level": 0,
     "landmark": "弗林德斯街車站",
-    "landmarkEn": "Flinders Street Station"
+    "landmarkEn": "Flinders Street Station",
+    "difficulty": 3,
+    "focus": 30
   },
   {
     "i": 121,
@@ -463,9 +474,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Burg_Nagoya_Mai_2026.jpg",
-    "level": 0,
     "landmark": "名古屋城",
-    "landmarkEn": "Nagoya Castle"
+    "landmarkEn": "Nagoya Castle",
+    "difficulty": 3
   },
   {
     "i": 142,
@@ -475,9 +486,9 @@
     "license": "CC BY-SA 3.0 de",
     "link": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg",
-    "level": 0,
     "landmark": "比薩斜塔",
-    "landmarkEn": "Leaning Tower of Pisa"
+    "landmarkEn": "Leaning Tower of Pisa",
+    "difficulty": 1
   },
   {
     "i": 25,
@@ -487,9 +498,10 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Jakarta-Panorama.jpg",
-    "level": 1,
     "landmark": "印尼國家紀念塔",
-    "landmarkEn": "National Monument · Monas"
+    "landmarkEn": "National Monument · Monas",
+    "difficulty": 4,
+    "focus": 76
   },
   {
     "i": 26,
@@ -499,9 +511,9 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
-    "level": 1,
     "landmark": "畢爾包古根漢美術館",
-    "landmarkEn": "Guggenheim Museum Bilbao"
+    "landmarkEn": "Guggenheim Museum Bilbao",
+    "difficulty": 5
   },
   {
     "i": 27,
@@ -511,9 +523,9 @@
     "license": "CC BY 4.0",
     "link": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
-    "level": 1,
     "landmark": "原子球塔",
-    "landmarkEn": "Atomium"
+    "landmarkEn": "Atomium",
+    "difficulty": 3
   },
   {
     "i": 28,
@@ -523,9 +535,9 @@
     "license": "CC BY-SA 2.0",
     "link": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:El_Obelisco_on_Christmas_night_(5462757279).jpg",
-    "level": 1,
     "landmark": "布宜諾斯艾利斯方尖碑",
-    "landmarkEn": "Obelisco de Buenos Aires"
+    "landmarkEn": "Obelisco de Buenos Aires",
+    "difficulty": 4
   },
   {
     "i": 29,
@@ -535,9 +547,9 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
-    "level": 1,
     "landmark": "桌山",
-    "landmarkEn": "Table Mountain"
+    "landmarkEn": "Table Mountain",
+    "difficulty": 4
   },
   {
     "i": 30,
@@ -547,9 +559,10 @@
     "license": "CC0",
     "link": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Lima_Navidad_2017_(238941211).jpeg",
-    "level": 1,
     "landmark": "利馬武器廣場",
-    "landmarkEn": "Plaza Mayor de Lima"
+    "landmarkEn": "Plaza Mayor de Lima",
+    "difficulty": 5,
+    "focus": 30
   },
   {
     "i": 31,
@@ -559,9 +572,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_night_Baku%2C_Azerbaijan_IMG_9682.jpg",
-    "level": 1,
     "landmark": "火焰塔",
-    "landmarkEn": "Flame Towers"
+    "landmarkEn": "Flame Towers",
+    "difficulty": 5
   },
   {
     "i": 33,
@@ -571,9 +584,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_%28Edited%29.jpeg",
-    "level": 1,
     "landmark": "泰姬瑪哈陵",
-    "landmarkEn": "Taj Mahal"
+    "landmarkEn": "Taj Mahal",
+    "difficulty": 3
   },
   {
     "i": 34,
@@ -583,9 +596,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
-    "level": 1,
     "landmark": "風之宮殿",
-    "landmarkEn": "Hawa Mahal"
+    "landmarkEn": "Hawa Mahal",
+    "difficulty": 4
   },
   {
     "i": 36,
@@ -595,9 +608,9 @@
     "license": "CC BY-SA 2.0",
     "link": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Hanoi%2C_Vietnam_%2812041825854%29.jpg",
-    "level": 1,
     "landmark": "一柱寺",
-    "landmarkEn": "One Pillar Pagoda"
+    "landmarkEn": "One Pillar Pagoda",
+    "difficulty": 5
   },
   {
     "i": 37,
@@ -607,9 +620,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_2017.jpg",
-    "level": 1,
     "landmark": "大金塔",
-    "landmarkEn": "Shwedagon Pagoda"
+    "landmarkEn": "Shwedagon Pagoda",
+    "difficulty": 4
   },
   {
     "i": 38,
@@ -619,9 +632,10 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Auckland_Sky_Tower_in_Christmas_colours.jpg",
-    "level": 1,
     "landmark": "天空塔",
-    "landmarkEn": "Sky Tower"
+    "landmarkEn": "Sky Tower",
+    "difficulty": 3,
+    "focus": 72
   },
   {
     "i": 40,
@@ -631,9 +645,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Culture_and_Science_lit_green_with_a_Christmas_tree,_Warsaw_(IMG_4719).jpg",
-    "level": 1,
     "landmark": "科學文化宮",
-    "landmarkEn": "Palace of Culture and Science"
+    "landmarkEn": "Palace of Culture and Science",
+    "difficulty": 3
   },
   {
     "i": 41,
@@ -643,9 +657,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Helsingin_tuomiokirkko_Tuomaan_markkinoiden_aikaan.jpg",
-    "level": 1,
     "landmark": "赫爾辛基大教堂",
-    "landmarkEn": "Helsinki Cathedral"
+    "landmarkEn": "Helsinki Cathedral",
+    "difficulty": 3
   },
   {
     "i": 42,
@@ -655,9 +669,9 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Hemispheric_Twilight_-_Valencia%2C_Spain_-_Jan_2007.jpg",
-    "level": 1,
     "landmark": "藝術科學城半球體劇院",
-    "landmarkEn": "L’Hemisfèric"
+    "landmarkEn": "L’Hemisfèric",
+    "difficulty": 5
   },
   {
     "i": 43,
@@ -667,9 +681,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
-    "level": 1,
     "landmark": "西班牙廣場",
-    "landmarkEn": "Plaza de España"
+    "landmarkEn": "Plaza de España",
+    "difficulty": 4
   },
   {
     "i": 44,
@@ -679,9 +693,9 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
-    "level": 1,
     "landmark": "貝倫塔",
-    "landmarkEn": "Belém Tower"
+    "landmarkEn": "Belém Tower",
+    "difficulty": 3
   },
   {
     "i": 45,
@@ -691,9 +705,9 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_02.JPG",
-    "level": 1,
     "landmark": "路易一世大橋",
-    "landmarkEn": "Dom Luís I Bridge"
+    "landmarkEn": "Dom Luís I Bridge",
+    "difficulty": 4
   },
   {
     "i": 46,
@@ -703,9 +717,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Marokko0112_%28retouched%29.jpg",
-    "level": 1,
     "landmark": "庫圖比亞清真寺宣禮塔",
-    "landmarkEn": "Koutoubia Mosque Minaret"
+    "landmarkEn": "Koutoubia Mosque Minaret",
+    "difficulty": 5
   },
   {
     "i": 47,
@@ -715,21 +729,21 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Iceland_December_2014_(15383968363).jpg",
-    "level": 1,
     "landmark": "哈爾格林姆教堂",
-    "landmarkEn": "Hallgrímskirkja"
+    "landmarkEn": "Hallgrímskirkja",
+    "difficulty": 3
   },
   {
     "i": 113,
     "zh": "阿姆斯特丹",
     "en": "Amsterdam",
-    "author": "Trougnouf (Benoit Brummer)",
-    "license": "CC BY 4.0",
-    "link": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg",
-    "level": 1,
+    "author": "Syd Storm",
+    "license": "CC0",
+    "link": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:ICE_Amsterdam_-_I_amsterdam_-_Rijksmuseum_2016.jpg",
     "landmark": "荷蘭國家博物館",
-    "landmarkEn": "Rijksmuseum"
+    "landmarkEn": "Rijksmuseum",
+    "difficulty": 3
   },
   {
     "i": 123,
@@ -739,9 +753,10 @@
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
-    "level": 1,
     "landmark": "聖母百花大教堂",
-    "landmarkEn": "Florence Cathedral"
+    "landmarkEn": "Florence Cathedral",
+    "difficulty": 3,
+    "focus": 82
   },
   {
     "i": 125,
@@ -751,9 +766,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Renaissance_Center%2C_Detroit%2C_Michigan_from_S_2014-12-07.jpg",
-    "level": 1,
     "landmark": "文藝復興中心",
-    "landmarkEn": "Renaissance Center"
+    "landmarkEn": "Renaissance Center",
+    "difficulty": 5
   },
   {
     "i": 126,
@@ -763,21 +778,21 @@
     "license": "CC BY-SA 2.5",
     "link": "https://creativecommons.org/licenses/by-sa/2.5",
     "source": "https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg",
-    "level": 1,
     "landmark": "聖路易拱門",
-    "landmarkEn": "Gateway Arch"
+    "landmarkEn": "Gateway Arch",
+    "difficulty": 4
   },
   {
     "i": 127,
     "zh": "德里|新德里",
     "en": "Delhi",
-    "author": "Wasir kasab",
-    "license": "CC BY 4.0",
-    "link": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_2022.jpg",
-    "level": 1,
+    "author": "Deepak Venugopal",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Qutab_Minar_with_Lighting.jpg",
     "landmark": "古德卜塔",
-    "landmarkEn": "Qutb Minar"
+    "landmarkEn": "Qutb Minar",
+    "difficulty": 5
   },
   {
     "i": 128,
@@ -787,9 +802,9 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Wat_Rong_Khun_-_Chiang_Rai.jpg",
-    "level": 1,
     "landmark": "白廟",
-    "landmarkEn": "Wat Rong Khun"
+    "landmarkEn": "Wat Rong Khun",
+    "difficulty": 3
   },
   {
     "i": 129,
@@ -799,45 +814,47 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Panama_08_2013_F%26F_Tower_7103.JPG",
-    "level": 1,
     "landmark": "螺旋塔",
-    "landmarkEn": "F&F Tower"
+    "landmarkEn": "F&F Tower",
+    "difficulty": 5
   },
   {
     "i": 131,
     "zh": "斯德哥爾摩",
     "en": "Stockholm",
-    "author": "ArildV",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Stockholms_stadshus_February_2026_02.jpg",
-    "level": 1,
+    "author": "Koyos",
+    "license": "Public domain",
+    "link": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Stockholm-City-Hall-2-Winter-2010.jpg",
     "landmark": "斯德哥爾摩市政廳",
-    "landmarkEn": "Stockholm City Hall"
+    "landmarkEn": "Stockholm City Hall",
+    "difficulty": 4
   },
   {
     "i": 132,
     "zh": "卑爾根",
     "en": "Bergen",
-    "author": "Diego Delso, delso.photo",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bryggen%2C_Bergen%2C_Noruega%2C_2019-09-08%2C_DD_115-117_PAN.jpg",
-    "level": 1,
+    "author": "TimOve from Norway",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bryggen_in_Bergen_decorated_for_Christmas_(30763486373).jpg",
     "landmark": "布呂根碼頭",
-    "landmarkEn": "Bryggen"
+    "landmarkEn": "Bryggen",
+    "difficulty": 4,
+    "focus": 100
   },
   {
     "i": 133,
     "zh": "奧斯陸",
     "en": "Oslo",
-    "author": "Pierre Blaché",
-    "license": "CC0",
-    "link": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg",
-    "level": 1,
+    "author": "YougoPL",
+    "license": "CC BY 2.0",
+    "link": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oslo_in_the_winter_-_Opera_(night).jpg",
     "landmark": "奧斯陸歌劇院",
-    "landmarkEn": "Oslo Opera House"
+    "landmarkEn": "Oslo Opera House",
+    "difficulty": 4,
+    "focus": 26
   },
   {
     "i": 135,
@@ -847,9 +864,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Alejandro_Nevski_--_2019_--_Sof%C3%ADa%2C_Bulgaria.jpg",
-    "level": 1,
     "landmark": "亞歷山大涅夫斯基主教座堂",
-    "landmarkEn": "Alexander Nevsky Cathedral"
+    "landmarkEn": "Alexander Nevsky Cathedral",
+    "difficulty": 5
   },
   {
     "i": 136,
@@ -859,9 +876,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Hram_svetog_save_beograd_0005_%28edited%29.jpg",
-    "level": 1,
     "landmark": "聖薩瓦教堂",
-    "landmarkEn": "Church of Saint Sava"
+    "landmarkEn": "Church of Saint Sava",
+    "difficulty": 5
   },
   {
     "i": 138,
@@ -871,9 +888,9 @@
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dubrovnik_s_24.jpg",
-    "level": 1,
     "landmark": "杜布羅夫尼克古城牆",
-    "landmarkEn": "Walls of Dubrovnik"
+    "landmarkEn": "Walls of Dubrovnik",
+    "difficulty": 4
   },
   {
     "i": 140,
@@ -883,21 +900,22 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bellas_Artes_01.jpg",
-    "level": 1,
     "landmark": "藝術宮",
-    "landmarkEn": "Palacio de Bellas Artes"
+    "landmarkEn": "Palacio de Bellas Artes",
+    "difficulty": 4
   },
   {
     "i": 141,
     "zh": "布拉提斯拉瓦|布拉迪斯拉發",
     "en": "Bratislava",
-    "author": "C.Stadler/Bwag",
+    "author": "Christian David",
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bratislava_-_Burg_%28b%29.JPG",
-    "level": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Town_and_castle_from_Michael%27s_Gate,_Bratislava_Region.jpg",
     "landmark": "布拉提斯拉瓦城堡",
-    "landmarkEn": "Bratislava Castle"
+    "landmarkEn": "Bratislava Castle",
+    "difficulty": 5,
+    "focus": 22
   },
   {
     "i": 143,
@@ -907,45 +925,48 @@
     "license": "CC BY 4.0",
     "link": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Casablanca_panorama.jpg",
-    "level": 1,
     "landmark": "哈桑二世清真寺",
-    "landmarkEn": "Hassan II Mosque"
+    "landmarkEn": "Hassan II Mosque",
+    "difficulty": 5
   },
   {
     "i": 144,
     "zh": "格拉納達",
     "en": "Granada",
-    "author": "Benjamin Smith (photograph) & Diego Delso, delso.photo",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
-    "level": 1,
+    "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "link": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Granada_Spain_Alhambra-seen-from-Albaic%C3%ADn-01.jpg",
     "landmark": "阿爾罕布拉宮",
-    "landmarkEn": "Alhambra"
+    "landmarkEn": "Alhambra",
+    "difficulty": 4,
+    "focus": 75
   },
   {
     "i": 145,
     "zh": "雪菲爾|謝菲爾德",
     "en": "Sheffield",
-    "author": "Tim Green from Bradford",
-    "license": "CC BY 2.0",
-    "link": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sheffield_Town_Hall_%2827475677653%29.jpg",
-    "level": 1,
+    "author": "Christmas in the Peace Gardens by Graham Hogg",
+    "license": "CC BY-SA 2.0",
+    "link": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_in_the_Peace_Gardens_-_geograph.org.uk_-_7350930.jpg",
     "landmark": "雪菲爾市政廳",
-    "landmarkEn": "Sheffield Town Hall"
+    "landmarkEn": "Sheffield Town Hall",
+    "difficulty": 5,
+    "focus": 8
   },
   {
     "i": 147,
     "zh": "杜林|都靈",
     "en": "Turin",
-    "author": "Gunnar Klack",
+    "author": "Mario_Forcherio",
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2026-06-10-Mole-Antonelliana.jpg",
-    "level": 1,
+    "source": "https://commons.wikimedia.org/wiki/File:Torino_-_Mole_Antonelliana_-_2026-09-21_13-41-48_001.jpg",
     "landmark": "安托內利尖塔",
-    "landmarkEn": "Mole Antonelliana"
+    "landmarkEn": "Mole Antonelliana",
+    "difficulty": 5,
+    "focus": 24
   },
   {
     "i": 150,
@@ -955,260 +976,279 @@
     "license": "CC BY-SA 3.0",
     "link": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Mtkvari_-_panoramio.jpg",
-    "level": 1,
     "landmark": "和平橋",
-    "landmarkEn": "Bridge of Peace"
+    "landmarkEn": "Bridge of Peace",
+    "difficulty": 5
   },
   {
     "i": 48,
     "zh": "史特拉斯堡|斯特拉斯堡",
     "en": "Strasbourg",
-    "author": "Diliff",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
-    "level": 2,
+    "author": "Tangopaso",
+    "license": "Public domain",
+    "link": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Rue_Merciere_(Strasbourg).jpg",
     "landmark": "史特拉斯堡聖母大教堂",
-    "landmarkEn": "Strasbourg Cathedral"
+    "landmarkEn": "Strasbourg Cathedral",
+    "difficulty": 3,
+    "festive": true
   },
   {
     "i": 49,
     "zh": "紐倫堡",
     "en": "Nuremberg",
-    "author": "User:Kolossos",
+    "author": "Roland Berger",
     "license": "CC BY-SA 3.0",
-    "link": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Nuremberg_Frauenkirche_edit.jpg",
-    "level": 2,
+    "link": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christkindlesmarkt_nuernberg.jpg",
     "landmark": "紐倫堡聖母教堂",
-    "landmarkEn": "Frauenkirche, Nuremberg"
+    "landmarkEn": "Frauenkirche, Nuremberg",
+    "difficulty": 4,
+    "festive": true
   },
   {
     "i": 50,
     "zh": "德勒斯登|德累斯頓",
     "en": "Dresden",
-    "author": "Netopyr",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg",
-    "level": 2,
-    "landmark": "德勒斯登聖母教堂",
-    "landmarkEn": "Dresden Frauenkirche"
+    "author": "Pixel Shaper",
+    "license": "CC BY 3.0",
+    "link": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Striezelmarkt_Dresden_(187340821).jpeg",
+    "landmark": "老市集廣場聖誕市集",
+    "landmarkEn": "Striezelmarkt · Altmarkt",
+    "difficulty": 4,
+    "festive": true,
+    "focus": 72
   },
   {
     "i": 51,
     "zh": "維也納",
     "en": "Vienna",
-    "author": "Thomas Ledl",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Wien_Rathaus_hochaufl%C3%B6send.jpg",
-    "level": 2,
+    "author": "Manfred Werner - User:Tsui",
+    "license": "CC BY-SA 3.0",
+    "link": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_Rathaus_Christkindlmarkt_Dez2006A.jpg",
     "landmark": "維也納市政廳",
-    "landmarkEn": "Vienna City Hall"
-  },
-  {
-    "i": 52,
-    "zh": "科隆",
-    "en": "Cologne",
-    "author": "Raimond Spekking ",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
-    "level": 2,
-    "landmark": "科隆大教堂",
-    "landmarkEn": "Cologne Cathedral"
+    "landmarkEn": "Vienna City Hall",
+    "difficulty": 3,
+    "festive": true
   },
   {
     "i": 53,
     "zh": "慕尼黑",
     "en": "Munich",
-    "author": "Steffen Flor",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_2018.jpg",
-    "level": 2,
+    "author": "User: Bbb at wikivoyage shared",
+    "license": "CC BY-SA 3.0",
+    "link": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Muc_MarienplatzChristkindlesmarkt.jpg",
     "landmark": "慕尼黑新市政廳",
-    "landmarkEn": "New Town Hall · Neues Rathaus"
+    "landmarkEn": "New Town Hall · Neues Rathaus",
+    "difficulty": 3,
+    "festive": true,
+    "focus": 62
   },
   {
     "i": 55,
     "zh": "布達佩斯",
     "en": "Budapest",
-    "author": "Kilyann Le Hen",
-    "license": "CC BY 4.0",
-    "link": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg",
-    "level": 2,
-    "landmark": "匈牙利國會大廈",
-    "landmarkEn": "Hungarian Parliament Building"
+    "author": "Elekes Andor",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Advent_Basilica.jpg",
+    "landmark": "聖伊什特萬聖殿",
+    "landmarkEn": "St. Stephen’s Basilica",
+    "difficulty": 3,
+    "festive": true
   },
   {
     "i": 56,
     "zh": "薩爾斯堡|薩爾茨堡",
     "en": "Salzburg",
-    "author": "C.Stadler/Bwag",
+    "author": "Salzburger Nockerl",
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG",
-    "level": 2,
-    "landmark": "薩爾斯堡要塞",
-    "landmarkEn": "Hohensalzburg Fortress"
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_Market_Salzburg_Austria_.jpg",
+    "landmark": "薩爾斯堡主教座堂",
+    "landmarkEn": "Salzburg Cathedral",
+    "difficulty": 4,
+    "festive": true
   },
   {
     "i": 57,
     "zh": "塔林",
     "en": "Tallinn",
-    "author": "Ivar Leidus",
-    "license": "CC BY-SA 3.0 ee",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Tallinna_Raekoda_11-06-2013.jpg",
-    "level": 2,
+    "author": "Marizt",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J%C3%B5ulu_aeg.jpg",
     "landmark": "塔林市政廳",
-    "landmarkEn": "Tallinn Town Hall"
+    "landmarkEn": "Tallinn Town Hall",
+    "difficulty": 5,
+    "festive": true,
+    "focus": 69
   },
   {
     "i": 58,
     "zh": "克拉科夫|克拉考",
     "en": "Krakow",
-    "author": "Jakub Hałun",
+    "author": "Silar",
     "license": "CC BY-SA 4.0",
     "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:20200516_Sukiennice_w_Krakowie_0909_9963.jpg",
-    "level": 2,
+    "source": "https://commons.wikimedia.org/wiki/File:02019_1352_Winterferien_2019,_Krakau.jpg",
     "landmark": "紡織會館",
-    "landmarkEn": "Kraków Cloth Hall"
+    "landmarkEn": "Kraków Cloth Hall",
+    "difficulty": 4,
+    "festive": true,
+    "focus": 42
   },
   {
     "i": 59,
     "zh": "哥本哈根",
     "en": "Copenhagen",
-    "author": "European Commission",
-    "license": "CC BY 4.0",
-    "link": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg",
-    "level": 2,
-    "landmark": "新港運河",
-    "landmarkEn": "Nyhavn"
-  },
-  {
-    "i": 60,
-    "zh": "愛丁堡",
-    "en": "Edinburgh",
-    "author": "瑞丽江的河水",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg",
-    "level": 2,
-    "landmark": "愛丁堡城堡",
-    "landmarkEn": "Edinburgh Castle"
+    "author": "Susanne Nilsson",
+    "license": "CC BY-SA 2.0",
+    "link": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_spirit_at_Tivoli_(23437112769).jpg",
+    "landmark": "蒂沃利花園",
+    "landmarkEn": "Tivoli Gardens",
+    "difficulty": 4,
+    "festive": true
   },
   {
     "i": 62,
     "zh": "布魯日",
     "en": "Bruges",
-    "author": "Adiel lo",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg",
-    "level": 2,
-    "landmark": "布魯日鐘樓",
-    "landmarkEn": "Belfry of Bruges"
+    "author": "Arthurious",
+    "license": "CC BY 4.0",
+    "link": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruges_Winter_Market.jpg",
+    "landmark": "市集廣場省議會宮",
+    "landmarkEn": "Provincial Court · Markt",
+    "difficulty": 4,
+    "festive": true
   },
   {
     "i": 63,
     "zh": "法蘭克福",
     "en": "Frankfurt",
-    "author": "Thomas Wolf, www.foto-tw.de",
-    "license": "CC BY-SA 3.0 de",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Frankfurter_R%C3%B6mer_2019.jpg",
-    "level": 2,
-    "landmark": "羅馬人市政廳",
-    "landmarkEn": "Römer"
-  },
-  {
-    "i": 64,
-    "zh": "萊比錫|萊比希",
-    "en": "Leipzig",
-    "author": "Stein53",
+    "author": "Matti Blume",
     "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:V%C3%B6lkerschlachtdenkmal_Leipzig_beim_Nacht.jpg",
-    "level": 2,
-    "landmark": "民族大會戰紀念碑",
-    "landmarkEn": "Monument to the Battle of the Nations"
-  },
-  {
-    "i": 65,
-    "zh": "阿亨|亞琛",
-    "en": "Aachen",
-    "author": "CEphoto, Uwe Aranas",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg",
-    "level": 2,
-    "landmark": "阿亨大教堂",
-    "landmarkEn": "Aachen Cathedral"
-  },
-  {
-    "i": 66,
-    "zh": "魁北克市|魁北克",
-    "en": "Quebec City",
-    "author": "Bernard Gagnon",
-    "license": "CC BY-SA 4.0",
-    "link": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_02.jpg",
-    "level": 2,
-    "landmark": "芳堤娜城堡飯店",
-    "landmarkEn": "Château Frontenac"
+    "link": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_market,_Frankfurt_am_Main_(LRM_20241212_205503-2).jpg",
+    "landmark": "羅馬廣場",
+    "landmarkEn": "Römerberg",
+    "difficulty": 4,
+    "festive": true,
+    "focus": 45
   },
   {
     "i": 67,
     "zh": "曼徹斯特",
     "en": "Manchester",
-    "author": "Mark Andrew.",
+    "author": "Mikey from Wythenshawe, Manchester, UK",
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Manchester_Town_Hall_from_Lloyd_St.jpg",
-    "level": 2,
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Town_Hall_Christmas_2008,_Manchester.jpg",
     "landmark": "曼徹斯特市政廳",
-    "landmarkEn": "Manchester Town Hall"
+    "landmarkEn": "Manchester Town Hall",
+    "difficulty": 4,
+    "festive": true
   },
   {
-    "i": 68,
-    "zh": "里加",
-    "en": "Riga",
-    "author": "Diliff",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg",
-    "level": 2,
-    "landmark": "黑頭宮",
-    "landmarkEn": "House of the Black Heads"
+    "i": 72,
+    "zh": "布拉格",
+    "en": "Prague",
+    "author": "I, Krokodyl",
+    "license": "CC BY 2.5",
+    "link": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_Prague_2005_5625.JPG",
+    "landmark": "老城廣場泰恩教堂",
+    "landmarkEn": "Church of Our Lady before Týn · Old Town Square",
+    "difficulty": 3,
+    "festive": true,
+    "focus": 47
   },
   {
-    "i": 70,
-    "zh": "因斯布魯克|茵斯布魯克",
-    "en": "Innsbruck",
-    "author": "Bbb",
-    "license": "CC BY-SA 3.0",
-    "link": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:IA_GoldenesDachl-A.jpg",
-    "level": 2,
-    "landmark": "黃金屋頂",
-    "landmarkEn": "Golden Roof · Goldenes Dachl"
+    "i": 73,
+    "zh": "雪梨|悉尼",
+    "en": "Sydney",
+    "author": "Bookish Worm",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Light_show_at_St._Mary%27s_Cathedral.jpg",
+    "landmark": "聖瑪麗主教座堂",
+    "landmarkEn": "St Mary’s Cathedral",
+    "difficulty": 4,
+    "festive": true
   },
   {
-    "i": 71,
-    "zh": "科爾馬|柯爾瑪",
-    "en": "Colmar",
-    "author": "--sinava-- from Berlin",
+    "i": 74,
+    "zh": "墨爾本",
+    "en": "Melbourne",
+    "author": "Chris Phutully from Australia",
     "license": "CC BY 2.0",
     "link": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:View_of_%C3%89glise_Saint-Martin_%2843833049001%29.jpg",
-    "level": 2,
-    "landmark": "聖馬丁教堂",
-    "landmarkEn": "Saint Martin’s Church"
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Melbourne_Town_Hall_Christmas_Projection_(11418498496).jpg",
+    "landmark": "墨爾本市政廳",
+    "landmarkEn": "Melbourne Town Hall",
+    "difficulty": 4,
+    "festive": true,
+    "focus": 70
+  },
+  {
+    "i": 76,
+    "zh": "馬德里",
+    "en": "Madrid",
+    "author": "Barcex",
+    "license": "CC BY-SA 3.0",
+    "link": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Mercado_navide%C3%B1o_Plaza_Mayor_-_121223_175909.jpg",
+    "landmark": "主廣場",
+    "landmarkEn": "Plaza Mayor",
+    "difficulty": 4,
+    "festive": true,
+    "focus": 36
+  },
+  {
+    "i": 78,
+    "zh": "蘇黎世",
+    "en": "Zurich",
+    "author": "I, Parpan05",
+    "license": "CC BY-SA 3.0",
+    "link": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Z%C3%BCrich_2019b.jpeg",
+    "landmark": "蘇黎世歌劇院",
+    "landmarkEn": "Zürich Opera House",
+    "difficulty": 4,
+    "festive": true,
+    "focus": 40
+  },
+  {
+    "i": 151,
+    "zh": "維爾紐斯|維爾紐思",
+    "en": "Vilnius",
+    "author": "Pofka",
+    "license": "CC BY 4.0",
+    "link": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_tree_(Vilnius_Cathedral_Square,_2019)_3.jpg",
+    "landmark": "主教座堂廣場鐘樓",
+    "landmarkEn": "Cathedral Square Bell Tower",
+    "difficulty": 5,
+    "festive": true,
+    "focus": 59
+  },
+  {
+    "i": 152,
+    "zh": "弗羅茨瓦夫|弗羅次瓦夫|弗羅茲瓦夫|弗洛茨瓦夫|佛羅茲瓦夫|布雷斯勞",
+    "en": "Wrocław",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercado_de_Navidad,_Plaza_del_Mercado,_Breslavia,_Polonia,_2017-12-20,_DD_32-34_HDR.jpg",
+    "landmark": "舊市政廳與市集廣場",
+    "landmarkEn": "Old Town Hall · Market Square",
+    "difficulty": 5,
+    "festive": true,
+    "focus": 22
   }
 ]

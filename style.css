@@ -507,6 +507,7 @@ a {
   nav button {
     height: 32px;
     font-size: 14px;
+    gap: 4px;
     min-width: min(29vw, 98px);
   }
   h1 svg {
@@ -586,23 +587,6 @@ a {
   .moon {
     display: none;
   }
-}
-.cover[data-city="0"] {
-  object-position: 68% center;
-}
-.cover[data-city="4"],
-.cover[data-city="6"] {
-  object-position: 60% center;
-}
-.cover[data-city="30"],
-.cover[data-city="118"] {
-  object-position: 30% center;
-}
-.cover[data-city="38"] {
-  object-position: 72% center;
-}
-.cover[data-city="25"] {
-  object-position: 76% center;
 }
 
 .primary.start {
@@ -728,10 +712,6 @@ a {
     gap: 10px;
   }
 }
-nav button:last-child span {
-  font-size: 19px;
-  line-height: 1;
-}
 .snow,
 .flight {
   pointer-events: none;
@@ -834,12 +814,6 @@ nav button:last-child span {
   .snow {
     background: radial-gradient(white 1px, transparent 2px) 0 0/86px 91px;
   }
-}
-.cover[data-city="123"] {
-  object-position: 82% center;
-}
-.cover[data-city="105"] {
-  object-position: 39% center;
 }
 .answer b {
   text-align: right;
