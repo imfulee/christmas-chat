@@ -587,6 +587,20 @@ a {
     display: none;
   }
 }
+.cover[data-city="0"] {
+  object-position: 68% center;
+}
+.cover[data-city="4"],
+.cover[data-city="6"] {
+  object-position: 60% center;
+}
+.cover[data-city="30"],
+.cover[data-city="118"] {
+  object-position: 30% center;
+}
+.cover[data-city="38"] {
+  object-position: 72% center;
+}
 .cover[data-city="25"] {
   object-position: 76% center;
 }
